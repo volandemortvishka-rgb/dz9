@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "timestamp": "2023-08-21T08:00:00",
+      "signature": "MALWARE-CNC Win.Trojan.Jadtre variant outbound connection"
+    },
+    {
+      "timestamp": "2023-08-21T09:00:00",
+      "signature": "EXPLOIT Remote Windows Win32k elevation of privilege attempt"
+    },
+    {
+      "timestamp": "2023-08-21T10:00:00",
+      "signature": "EXPLOIT Java JRE to Oracle WebLogic RCE"
+    },
+    {
+      "timestamp": "2023-08-21T11:00:00",
+      "signature": "NETBIOS DCERPC NCACN-IP-TCP interfaces BO"
+    },
+    {
+      "timestamp": "2023-08-21T12:00:00",
+      "signature": "MALWARE-CNC User-Agent known malicious connecting IP"
+    },
+    {
+      "timestamp": "2023-08-21T13:00:00",
+      "signature": "INDICATOR-COMPROMISE Suspicious inbound to mySQL port 3306"
+    },
+    {
+      "timestamp": "2023-08-21T14:00:00",
+      "signature": "MALWARE-CNC Win.Trojan.Jadtre variant outbound connection"
+    },
+    {
+      "timestamp": "2023-08-21T15:00:00",
+      "signature": "EXPLOIT Multiple IIS 6.0 attempt"
+    },
+    {
+      "timestamp": "2023-08-21T16:00:00",
+      "signature": "MALWARE-CNC User-Agent known malicious connecting IP"
+    },
+    {
+      "timestamp": "2023-08-21T17:00:00",
+      "signature": "EXPLOIT Oracle 9i TNS Listener BO"
+    },
+    {
+      "timestamp": "2023-08-21T18:00:00",
+      "signature": "NETBIOS SMB-DS srvsvc NetrPathCanonicalize BO"
+    },
+    {
+      "timestamp": "2023-08-21T19:00:00",
+      "signature": "MALWARE-CNC Win.Trojan.Jadtre variant outbound connection"
+    }
+  ]
+}
